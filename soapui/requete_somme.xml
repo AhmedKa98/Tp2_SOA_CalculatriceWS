@@ -1,0 +1,10 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ser="http://service.calculatrice.fss.tn/">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ser:somme>
+         <a>12</a>
+         <b>4</b>
+      </ser:somme>
+   </soapenv:Body>
+</soapenv:Envelope>
